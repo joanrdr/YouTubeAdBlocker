@@ -1,0 +1,203 @@
+/* ========================================
+   YouTube Ad Blocker - CSS Layer
+   Oculta elementos de ads instantáneamente
+   ======================================== */
+
+/* Pre-roll / Mid-roll ad overlays */
+.ytp-ad-module,
+.ytp-ad-overlay-container,
+.ytp-ad-overlay-slot,
+.ytp-ad-text-overlay,
+.ytp-ad-image-overlay,
+.ytp-ad-skip-button-container,
+.ytp-ad-preview-container,
+.ytp-ad-action-interstitial,
+.ytp-ad-action-interstitial-background-container,
+.ytp-ad-action-interstitial-slot,
+.ytp-ad-player-overlay,
+.ytp-ad-player-overlay-layout,
+.ytp-ad-player-overlay-flyout-cta,
+.ytp-ad-progress-list,
+.ytp-ad-skip-ad-slot,
+.ytp-ad-visit-advertiser-button,
+.ytp-ad-survey,
+.ytp-ad-feedback-dialog-renderer,
+.ytp-suggested-action,
+.ytp-paid-content-overlay,
+.ytp-cards-teaser {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    height: 0 !important;
+    width: 0 !important;
+    overflow: hidden !important;
+}
+
+/* Player ad markers on timeline */
+.ytp-ad-progress,
+.ytp-ad-progress-list {
+    display: none !important;
+}
+
+/* Banner / display ads */
+#player-ads,
+#masthead-ad,
+#merch-shelf,
+#offer-module,
+ytd-ad-slot-renderer,
+ytd-banner-promo-renderer,
+ytd-statement-banner-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-promoted-sparkles-web-renderer,
+ytd-promoted-sparkles-text-search-renderer,
+ytd-promoted-video-renderer,
+ytd-display-ad-renderer,
+ytd-video-masthead-ad-v3-renderer,
+ytd-video-masthead-ad-advertiser-info-renderer,
+ytd-primetime-promo-renderer,
+ytd-action-companion-ad-renderer,
+ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+tp-yt-paper-dialog:has(#dismiss-button),
+ytd-mealbar-promo-renderer,
+ytd-popup-container:has(.ytd-mealbar-promo-renderer),
+ytd-rich-item-renderer:has(.ytd-ad-slot-renderer),
+ytd-rich-section-renderer:has(.ytd-statement-banner-renderer) {
+    display: none !important;
+}
+
+/* Sidebar ads */
+#related ytd-compact-promoted-video-renderer,
+#related ytd-promoted-sparkles-web-renderer,
+ytd-compact-promoted-item-renderer {
+    display: none !important;
+}
+
+/* Search ads */
+ytd-search-pyv-renderer,
+ytd-promoted-sparkles-text-search-renderer {
+    display: none !important;
+}
+
+/* Shorts ads */
+ytd-reel-video-renderer:has(.ytd-ad-slot-renderer),
+ytd-reel-player-overlay-renderer .ytp-ad-module {
+    display: none !important;
+}
+
+/* Premium upsell / promo banners */
+ytd-mealbar-promo-renderer,
+tp-yt-paper-dialog.ytd-mealbar-promo-renderer,
+ytd-popup-container tp-yt-paper-dialog:has(yt-mealbar-promo-renderer),
+.ytd-enforcement-message-view-model,
+#masthead-ad,
+ytd-brand-video-singleton-renderer,
+ytd-brand-video-shelf-renderer {
+    display: none !important;
+}
+
+/* Anti-adblock popup - YouTube's "ad blockers are not allowed" dialog */
+tp-yt-paper-dialog:has(yt-enforce-ad-blocker-renderer),
+yt-enforce-ad-blocker-renderer,
+#upsell-dialog-content,
+ytd-enforcement-message-view-model,
+tp-yt-paper-dialog:has(ytd-enforcement-message-view-model) {
+    display: none !important;
+}
+
+/* Overlay behind anti-adblock dialog */
+tp-yt-iron-overlay-backdrop {
+    display: none !important;
+}
+
+/* Fix: restore page scrolling when anti-adblock dialog is hidden */
+html[style*="overflow: hidden"],
+body[style*="overflow: hidden"] {
+    overflow: auto !important;
+}
+
+/* Sponsored badges / labels */
+.badge-style-type-ad,
+.ytd-badge-supported-renderer[aria-label="Anuncio"],
+.ytd-badge-supported-renderer[aria-label="Ad"],
+.ytd-badge-supported-renderer[aria-label="Sponsored"] {
+    display: none !important;
+}
+
+/* Movie / buy offers */
+ytd-movie-offer-module-renderer,
+.ytp-visit-advertiser-link {
+    display: none !important;
+}
+
+/* Annotations (classic) */
+.annotation,
+.iv-branding,
+iv-promo-contents {
+    display: none !important;
+}
+
+/* Ensure video player fills space properly when ads are hidden */
+.ad-showing .html5-main-video {
+    visibility: visible !important;
+}
+
+.ad-showing .video-ads {
+    display: none !important;
+}
+
+.ad-showing .ytp-ad-player-overlay-layout__player-card-container {
+    display: none !important;
+}
+
+/* ========================================
+   Anti-adblock messages & interruption dialogs
+   ======================================== */
+
+/* "Video se interrumpe" / "Ad blockers are not allowed" popup */
+yt-playability-error-supported-renderers,
+yt-playability-error-supported-renderers *,
+#error-screen,
+.yt-playability-error-supported-renderers,
+ytd-popup-container > tp-yt-paper-dialog,
+tp-yt-paper-dialog.ytd-popup-container,
+tp-yt-paper-dialog:has(#dismiss-button),
+tp-yt-paper-dialog:has(yt-upsell-dialog-renderer),
+yt-upsell-dialog-renderer,
+ytd-enforcement-message-view-model,
+yt-enforce-ad-blocker-renderer,
+tp-yt-paper-dialog:has(yt-enforce-ad-blocker-renderer),
+tp-yt-paper-dialog:has(ytd-enforcement-message-view-model) {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    position: fixed !important;
+    top: -9999px !important;
+    left: -9999px !important;
+    z-index: -1 !important;
+}
+
+/* Iron overlay backdrop (behind popup dialogs) */
+tp-yt-iron-overlay-backdrop,
+.tp-yt-iron-overlay-backdrop {
+    display: none !important;
+    opacity: 0 !important;
+}
+
+/* YouTube toast notifications about ad blockers */
+ytd-toast-renderer:has-text(/bloqueador/i),
+ytd-toast-renderer:has-text(/ad blocker/i),
+ytd-toast-renderer:has-text(/interrump/i),
+yt-notification-action-renderer[notification-action-type="AD_BLOCK"],
+paper-toast:has-text(/bloqueador/i),
+paper-toast:has-text(/ad blocker/i) {
+    display: none !important;
+}
+
+/* Ensure body scrolls when popup is hidden */
+html[style*="overflow: hidden"],
+body[style*="overflow: hidden"] {
+    overflow: auto !important;
+    position: static !important;
+}

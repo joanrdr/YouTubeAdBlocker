@@ -1,0 +1,337 @@
+[
+    {
+        "id": 1,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||doubleclick.net",
+            "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image", "ping"]
+        }
+    },
+    {
+        "id": 2,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||googlesyndication.com",
+            "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image", "ping"]
+        }
+    },
+    {
+        "id": 3,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||googleadservices.com",
+            "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image", "ping"]
+        }
+    },
+    {
+        "id": 4,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||google-analytics.com",
+            "resourceTypes": ["script", "xmlhttprequest", "ping"]
+        }
+    },
+    {
+        "id": 5,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||googletagmanager.com",
+            "resourceTypes": ["script", "xmlhttprequest"]
+        }
+    },
+    {
+        "id": 6,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/pagead/",
+            "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image"]
+        }
+    },
+    {
+        "id": 7,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/api/stats/ads",
+            "resourceTypes": ["xmlhttprequest", "ping"]
+        }
+    },
+    {
+        "id": 8,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/api/stats/atr",
+            "resourceTypes": ["xmlhttprequest", "ping"]
+        }
+    },
+    {
+        "id": 9,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/ptracking",
+            "resourceTypes": ["xmlhttprequest", "ping"]
+        }
+    },
+    {
+        "id": 10,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/get_midroll_info",
+            "resourceTypes": ["xmlhttprequest"]
+        }
+    },
+    {
+        "id": 11,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/error_204",
+            "resourceTypes": ["xmlhttprequest", "ping"]
+        }
+    },
+    {
+        "id": 12,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/generate_204",
+            "resourceTypes": ["xmlhttprequest", "ping"]
+        }
+    },
+    {
+        "id": 13,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||2mdn.net",
+            "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image"]
+        }
+    },
+    {
+        "id": 14,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||adsense.google.com",
+            "resourceTypes": ["script", "xmlhttprequest", "sub_frame"]
+        }
+    },
+    {
+        "id": 15,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||adservice.google.com",
+            "resourceTypes": ["script", "xmlhttprequest", "ping"]
+        }
+    },
+    {
+        "id": 16,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/ad_break",
+            "resourceTypes": ["xmlhttprequest"]
+        }
+    },
+    {
+        "id": 17,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/get_video_info*adformat",
+            "resourceTypes": ["xmlhttprequest"]
+        }
+    },
+    {
+        "id": 18,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||tpc.googlesyndication.com",
+            "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image"]
+        }
+    },
+    {
+        "id": 19,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||fundingchoicesmessages.google.com",
+            "resourceTypes": ["script", "xmlhttprequest", "sub_frame"]
+        }
+    },
+    {
+        "id": 20,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/youtubei/v1/log_event",
+            "resourceTypes": ["xmlhttprequest", "ping"]
+        }
+    },
+    {
+        "id": 21,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "*ad_type=*",
+            "initiatorDomains": ["youtube.com"],
+            "resourceTypes": ["xmlhttprequest"]
+        }
+    },
+    {
+        "id": 22,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "*&adurl=*",
+            "initiatorDomains": ["youtube.com"],
+            "resourceTypes": ["xmlhttprequest", "sub_frame"]
+        }
+    },
+    {
+        "id": 23,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||imasdk.googleapis.com",
+            "resourceTypes": ["script", "xmlhttprequest", "sub_frame"]
+        }
+    },
+    {
+        "id": 24,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/youtubei/v1/player/ad_break",
+            "resourceTypes": ["xmlhttprequest"]
+        }
+    },
+    {
+        "id": 25,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||play.google.com/log",
+            "resourceTypes": ["xmlhttprequest", "ping"]
+        }
+    },
+    {
+        "id": 26,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/csi_204",
+            "resourceTypes": ["xmlhttprequest", "ping"]
+        }
+    },
+    {
+        "id": 27,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||youtube.com/sw.js_data",
+            "resourceTypes": ["xmlhttprequest"]
+        }
+    },
+    {
+        "id": 28,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||static.doubleclick.net",
+            "resourceTypes": ["script", "image", "sub_frame"]
+        }
+    },
+    {
+        "id": 29,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||securepubads.g.doubleclick.net",
+            "resourceTypes": ["script", "xmlhttprequest", "sub_frame"]
+        }
+    },
+    {
+        "id": 30,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+            "urlFilter": "||pubads.g.doubleclick.net",
+            "resourceTypes": ["script", "xmlhttprequest", "sub_frame"]
+        }
+    },
+    {
+        "id": 50,
+        "priority": 10,
+        "action": { "type": "allow" },
+        "condition": {
+            "urlFilter": "||googlevideo.com/videoplayback",
+            "resourceTypes": ["media", "xmlhttprequest", "other"]
+        }
+    },
+    {
+        "id": 51,
+        "priority": 10,
+        "action": { "type": "allow" },
+        "condition": {
+            "urlFilter": "||youtube.com/youtubei/v1/player",
+            "resourceTypes": ["xmlhttprequest"]
+        }
+    },
+    {
+        "id": 52,
+        "priority": 10,
+        "action": { "type": "allow" },
+        "condition": {
+            "urlFilter": "||youtube.com/youtubei/v1/browse",
+            "resourceTypes": ["xmlhttprequest"]
+        }
+    },
+    {
+        "id": 53,
+        "priority": 10,
+        "action": { "type": "allow" },
+        "condition": {
+            "urlFilter": "||youtube.com/youtubei/v1/search",
+            "resourceTypes": ["xmlhttprequest"]
+        }
+    },
+    {
+        "id": 54,
+        "priority": 10,
+        "action": { "type": "allow" },
+        "condition": {
+            "urlFilter": "||youtube.com/youtubei/v1/next",
+            "resourceTypes": ["xmlhttprequest"]
+        }
+    },
+    {
+        "id": 55,
+        "priority": 10,
+        "action": { "type": "allow" },
+        "condition": {
+            "urlFilter": "||i.ytimg.com",
+            "resourceTypes": ["image"]
+        }
+    },
+    {
+        "id": 56,
+        "priority": 10,
+        "action": { "type": "allow" },
+        "condition": {
+            "urlFilter": "||yt3.ggpht.com",
+            "resourceTypes": ["image"]
+        }
+    }
+]

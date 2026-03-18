@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+    user-select: none;
+}
+.logo {
+    width: 120px; height: 120px;
+    background: linear-gradient(135deg, #ff0000, #cc0000);
+    border-radius: 28px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 8px 32px rgba(255, 0, 0, 0.3);
+    margin-bottom: 24px;
+    position: relative;
+}
+.logo::after {
+    content: '';
+    position: absolute;
+    width: 50px; height: 50px;
+    background: white;
+    clip-path: polygon(20% 0%, 100% 50%, 20% 100%);
+    transform: translateX(4px);
+}
+.shield {
+    position: absolute;
+    bottom: -8px; right: -8px;
+    width: 40px; height: 40px;
+    background: linear-gradient(135deg, #00c853, #009624);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0,200,83,0.4);
+    border: 3px solid #0a0a0a;
+}
+h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    background: linear-gradient(90deg, #fff, #ccc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.subtitle {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 32px;
+}
+.status {
+    padding: 12px 32px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.status.enabled {
+    background: rgba(0, 200, 83, 0.15);
+    color: #00c853;
+    border: 1px solid rgba(0, 200, 83, 0.3);
+}
+.status.disabled {
+    background: rgba(255, 82, 82, 0.15);
+    color: #ff5252;
+    border: 1px solid rgba(255, 82, 82, 0.3);
+}
+.hint {
+    margin-top: 24px;
+    font-size: 12px;
+    color: #555;
+    text-align: center;
+    line-height: 1.6;
+}
+.stats {
+    display: flex;
+    gap: 24px;
+    margin-top: 24px;
+}
+.stat {
+    text-align: center;
+}
+.stat-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ff4444;
+}
+.stat-label {
+    font-size: 11px;
+    color: #666;
+    margin-top: 4px;
+}
+.developer {
+    margin-top: 24px;
+    font-size: 14px;
+    color: #666;
+}
+.dev-name {
+    font-weight: 800;
+    font-size: 16px;
+    background: linear-gradient(90deg, #ff4444, #ff8800, #ff4444);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 3s linear infinite;
+}
+@keyframes shine {
+    to { background-position: 200% center; }
+}
+</style>
+</head>
+<body>
+    <div class="logo">
+        <div class="shield">&#10003;</div>
+    </div>
+    <h1>YouTube Ad Blocker</h1>
+    <p class="subtitle">Bloqueador de anuncios profesional para Safari</p>
+    <div id="status" class="status disabled">Verificando estado...</div>
+    <div class="stats">
+        <div class="stat">
+            <div class="stat-value">4</div>
+            <div class="stat-label">Capas de<br>protección</div>
+        </div>
+        <div class="stat">
+            <div class="stat-value">90+</div>
+            <div class="stat-label">Reglas de<br>bloqueo</div>
+        </div>
+        <div class="stat">
+            <div class="stat-value">0ms</div>
+            <div class="stat-label">Impacto en<br>rendimiento</div>
+        </div>
+    </div>
+    <p class="hint">
+        Activa la extensión en Safari → Ajustes → Extensiones<br>
+        Concede permiso para youtube.com
+    </p>
+    <div class="developer">
+        Desarrollado por <span class="dev-name">Joan Rodriguez</span>
+    </div>
+    <script>
+    function updateExtensionState(enabled) {
+        const el = document.getElementById('status');
+        if (enabled) {
+            el.className = 'status enabled';
+            el.textContent = '✓ Extensión activa en Safari';
+        } else {
+            el.className = 'status disabled';
+            el.textContent = '✗ Extensión no activada';
+        }
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,517 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20001; };
+		B10002 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20002; };
+		B10003 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B20003; };
+		B10004 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = B20004; };
+		B10025 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B20025; };
+		B10005 /* YouTubeAdBlocker Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B30001; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B10010 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20010; };
+		B10011 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = B20011; };
+		B10012 /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = B20012; };
+		B10013 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = B20013; };
+		B10014 /* styles.css in Resources */ = {isa = PBXBuildFile; fileRef = B20014; };
+		B10015 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = B20015; };
+		B10016 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = B20016; };
+		B10017 /* icon-48.png in Resources */ = {isa = PBXBuildFile; fileRef = B20017; };
+		B10018 /* icon-96.png in Resources */ = {isa = PBXBuildFile; fileRef = B20018; };
+		B10019 /* icon-128.png in Resources */ = {isa = PBXBuildFile; fileRef = B20019; };
+		B10020 /* icon-256.png in Resources */ = {isa = PBXBuildFile; fileRef = B20020; };
+		B10021 /* toolbar-16.png in Resources */ = {isa = PBXBuildFile; fileRef = B20021; };
+		B10022 /* toolbar-32.png in Resources */ = {isa = PBXBuildFile; fileRef = B20022; };
+		B10030 /* injected.js in Resources */ = {isa = PBXBuildFile; fileRef = B20030; };
+		B10031 /* rules.json in Resources */ = {isa = PBXBuildFile; fileRef = B20031; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B40001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B50001;
+			proxyType = 1;
+			remoteGlobalIDString = B60002;
+			remoteInfo = "YouTubeAdBlocker Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B70001 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B10005,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B20001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B20002 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		B20003 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Main.storyboard; path = "Base.lproj/Main.storyboard"; sourceTree = "<group>"; };
+		B20004 /* Main.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Main.html; path = "Base.lproj/Main.html"; sourceTree = "<group>"; };
+		B20005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B20006 /* YouTubeAdBlocker.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = YouTubeAdBlocker.entitlements; sourceTree = "<group>"; };
+		B20025 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B20010 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		B20011 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
+		B20012 /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = content.js; sourceTree = "<group>"; };
+		B20013 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = background.js; sourceTree = "<group>"; };
+		B20014 /* styles.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = styles.css; sourceTree = "<group>"; };
+		B20015 /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = popup.html; sourceTree = "<group>"; };
+		B20016 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = popup.js; sourceTree = "<group>"; };
+		B20017 /* icon-48.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-48.png"; sourceTree = "<group>"; };
+		B20018 /* icon-96.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-96.png"; sourceTree = "<group>"; };
+		B20019 /* icon-128.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-128.png"; sourceTree = "<group>"; };
+		B20020 /* icon-256.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-256.png"; sourceTree = "<group>"; };
+		B20021 /* toolbar-16.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "toolbar-16.png"; sourceTree = "<group>"; };
+		B20022 /* toolbar-32.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "toolbar-32.png"; sourceTree = "<group>"; };
+		B20030 /* injected.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = injected.js; sourceTree = "<group>"; };
+		B20031 /* rules.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = rules.json; sourceTree = "<group>"; };
+		B20040 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B20041 /* YouTubeAdBlockerExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = YouTubeAdBlockerExtension.entitlements; sourceTree = "<group>"; };
+		B30001 /* YouTubeAdBlocker Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "YouTubeAdBlocker Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B30002 /* YouTubeAdBlocker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YouTubeAdBlocker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B80001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B80002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B90001 = {
+			isa = PBXGroup;
+			children = (
+				B90002,
+				B90003,
+				B90010,
+			);
+			sourceTree = "<group>";
+		};
+		B90002 /* YouTubeAdBlocker */ = {
+			isa = PBXGroup;
+			children = (
+				B20001,
+				B20002,
+				B20003,
+				B20004,
+				B20005,
+				B20006,
+				B20025,
+			);
+			path = YouTubeAdBlocker;
+			sourceTree = "<group>";
+		};
+		B90003 /* YouTubeAdBlocker Extension */ = {
+			isa = PBXGroup;
+			children = (
+				B20010,
+				B90004,
+				B20040,
+				B20041,
+			);
+			path = "YouTubeAdBlocker Extension";
+			sourceTree = "<group>";
+		};
+		B90004 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B20011,
+				B20012,
+				B20013,
+				B20030,
+				B20014,
+				B20031,
+				B20015,
+				B20016,
+				B90005,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B90005 /* images */ = {
+			isa = PBXGroup;
+			children = (
+				B20017,
+				B20018,
+				B20019,
+				B20020,
+				B20021,
+				B20022,
+			);
+			path = images;
+			sourceTree = "<group>";
+		};
+		B90010 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B30002,
+				B30001,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B60001 /* YouTubeAdBlocker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB0001;
+			buildPhases = (
+				B80001,
+				BC0001,
+				BD0001,
+				B70001,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BE0001,
+			);
+			name = YouTubeAdBlocker;
+			productName = YouTubeAdBlocker;
+			productReference = B30002;
+			productType = "com.apple.product-type.application";
+		};
+		B60002 /* YouTubeAdBlocker Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB0002;
+			buildPhases = (
+				B80002,
+				BC0002,
+				BD0002,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "YouTubeAdBlocker Extension";
+			productName = "YouTubeAdBlocker Extension";
+			productReference = B30001;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B50001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B60001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					B60002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = BB0003;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				es,
+				Base,
+			);
+			mainGroup = B90001;
+			productRefGroup = B90010;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B60001,
+				B60002,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BD0001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10003,
+				B10004,
+				B10025,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD0002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10011,
+				B10012,
+				B10013,
+				B10030,
+				B10014,
+				B10031,
+				B10015,
+				B10016,
+				B10017,
+				B10018,
+				B10019,
+				B10020,
+				B10021,
+				B10022,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BC0001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10001,
+				B10002,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10010,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BE0001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B60002;
+			targetProxy = B40001;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		/* Debug - Project */
+		BF0001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		/* Release - Project */
+		BF0002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		/* Debug - App */
+		BF0003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = YouTubeAdBlocker/YouTubeAdBlocker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9L5JRPKL5B;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = YouTubeAdBlocker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joanrodriguez.YouTubeAdBlocker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+			};
+			name = Debug;
+		};
+		/* Release - App */
+		BF0004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = YouTubeAdBlocker/YouTubeAdBlocker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9L5JRPKL5B;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = YouTubeAdBlocker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joanrodriguez.YouTubeAdBlocker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+			};
+			name = Release;
+		};
+		/* Debug - Extension */
+		BF0005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "YouTubeAdBlocker Extension/YouTubeAdBlockerExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9L5JRPKL5B;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "YouTubeAdBlocker Extension/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.joanrodriguez.YouTubeAdBlocker.Extension;
+				PRODUCT_NAME = "YouTubeAdBlocker Extension";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		/* Release - Extension */
+		BF0006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "YouTubeAdBlocker Extension/YouTubeAdBlockerExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9L5JRPKL5B;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "YouTubeAdBlocker Extension/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.joanrodriguez.YouTubeAdBlocker.Extension;
+				PRODUCT_NAME = "YouTubeAdBlocker Extension";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BB0001 /* Build configuration list for PBXNativeTarget "YouTubeAdBlocker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF0003,
+				BF0004,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB0002 /* Build configuration list for PBXNativeTarget "YouTubeAdBlocker Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF0005,
+				BF0006,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB0003 /* Build configuration list for PBXProject "YouTubeAdBlocker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF0001,
+				BF0002,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = B50001;
+}
